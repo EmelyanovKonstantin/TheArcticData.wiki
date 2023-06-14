@@ -1,1 +1,4 @@
-Welcome to the TheArcticData wiki!
+Есть возможность сбилдить приложение на GitHub, скачать и запустить у себя.
+Для этого нужно:
+
+1.![](https://disk.yandex.ru/i/hMg2aj1VRuHnGg)
