@@ -1,5 +1,6 @@
 Есть возможность сбилдить приложение на GitHub, скачать и запустить у себя.<br>
-Для этого нужно:
+Для этого на вашем компьютере должна быть установлена Java 17.
+После этого нужно сделать следующие шаги:<br>
 
 1.Зайти Actions-> Build -> run workflow<br>
 ![](https://downloader.disk.yandex.ru/preview/a7ed3f21e059a1942f9977787581f22c35da2c7073ea57ad7ff2e7e31e904709/648a867e/5I4TEuZ_KIyk1oO9yyEA3mpYd_O5CE3Mwp51bEbTJ8FSc0c9zB1cM-E2Y-FDnUBnLktUV1KoXhsXgt1J6M5hyg%3D%3D?uid=0&filename=Example4.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=2048x2048)
