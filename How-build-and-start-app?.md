@@ -16,4 +16,5 @@
 `java -jar app.jar`<br>
 6.Перейти на <br>
 `http://localhost:8080/index.html`<br>
-` http://localhost:8080/mapbox.html или другие станицы`
+`http://localhost:8080/mapbox.html`<br>
+ или другие станицы
