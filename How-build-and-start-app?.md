@@ -15,7 +15,7 @@
 ![](https://downloader.disk.yandex.ru/preview/6119b62b7b6f76f4432347ba6b535e2d52d90f073380d08997074952b88c21e4/648a870b/_mM9BaXNWNFY7O-YF8u1t2pYd_O5CE3Mwp51bEbTJ8FVlwuXr1HsYmE7Jp6t55Oy3URHFjuWHPx-6fBYfJzRhQ%3D%3D?uid=0&filename=Example6.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=2048x2048)
 4.Скачать app.jar <br>
 <br>
-![](https://downloader.disk.yandex.ru/preview/50fe081391f2bfb437c0d652f07495874cc4c7d54b062a12b08b3796381a6d73/648a8733/5dGTIyxRGungXgvM1sqY9GpYd_O5CE3Mwp51bEbTJ8GoJSxu1G1XvV1OIH4JLb2wSeq-CNiJEgB1oYmBx1Lk-g%3D%3D?uid=0&filename=Example7.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=2048x2048)
+![](https://downloader.disk.yandex.ru/preview/5a9e03dd1fcf0f8cae0761e19251b04894b633cfc63bdd0230ac9fb144ec8209/648b2d81/5dGTIyxRGungXgvM1sqY9GpYd_O5CE3Mwp51bEbTJ8GoJSxu1G1XvV1OIH4JLb2wSeq-CNiJEgB1oYmBx1Lk-g%3D%3D?uid=0&filename=Example7.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=2048x2048)
 5.На своём компьютере открыть командную строку в директории расположения файла и выполнить команду:<br>
 `java -jar app.jar`<br>
 6.Перейти на <br>
